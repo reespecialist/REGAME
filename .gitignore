@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+.venv/
+venv/
+*.so
+*.o
+*.bin
+*.dump
+*.apk
+*.log
+.DS_Store
+Thumbs.db
