@@ -1,5 +1,9 @@
 # REGAME
 
+[![CI](https://github.com/reespecialist/REGAME/actions/workflows/ci.yml/badge.svg)](https://github.com/reespecialist/REGAME/actions/workflows/ci.yml)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 **Reverse Engineer Any Android Game and Develop a Tool** — an AI-agent-first **MCP server**, **CLI**, **Agent Skill (`SKILL.md`)**, **Android RE playbooks**, and **clean `LD_PRELOAD` + `AF_UNIX` IPC templates**.
 
 > Built for **authorized security research, QA automation, telemetry/overlay tooling, modding, and educational binary analysis** on Android (`arm64-v8a` and `x86_64` emulators).
